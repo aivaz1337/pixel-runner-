@@ -1,0 +1,12 @@
+{
+  "name": "pixel-runner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "live-server . --port=3000 --no-browser",
+    "generate-assets": "node scripts/generate-assets.js"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
